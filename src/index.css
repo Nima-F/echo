@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.rtl{
+    direction: rtl;
+}
+.ltf{
+    direction: ltf;
+}
+.swiper-box{
+    display: flex;
+}
